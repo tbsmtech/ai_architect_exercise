@@ -22,4 +22,7 @@ print(combined_profile)
 
 print("Removed element AADHAR from merged Dictionary")
 combined_profile.pop("AADHAR")
-print(combined_profile)
+#print(combined_profile)
+
+for i in combined_profile:
+    print( i, "\t:" , combined_profile[i])  
