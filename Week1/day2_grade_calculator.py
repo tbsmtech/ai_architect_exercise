@@ -15,7 +15,6 @@ def get_grade(mark):
     else:
         return "E"
 
-
 def add_student():
     # Validate name (cannot be empty)
     while True:
