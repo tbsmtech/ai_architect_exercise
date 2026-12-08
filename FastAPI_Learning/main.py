@@ -1,6 +1,5 @@
 #Should install FastAPI before running this in this venv
 #.\venv\Scripts\python.exe -m pip install fastapi
-
 from fastapi import FastAPI
 import uvicorn
 # Create FastAPI application
@@ -21,8 +20,6 @@ def get_farmers():
             {"id": 3, "name": "Bala"}
         ]
     }
-
-
 # third API endpoint
 @app.get("/farmers/{id}")
 def get_farmers(id: int ):
@@ -31,8 +28,6 @@ def get_farmers(id: int ):
          "name": "Ramesh",
          "district": "Thanjavur"
          }       
-    
-
 if __name__ == "__main__":
     uvicorn.run(
         "main:app",
@@ -40,4 +35,3 @@ if __name__ == "__main__":
         port=8000,
         reload=True
     )
-

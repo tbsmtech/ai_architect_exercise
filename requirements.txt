@@ -1,4 +1,5 @@
 dotenv==0.9.9
 psycopg2-binary==2.9.12
 python-dotenv==1.2.1
+streamlit
 tzdata==2026.6
