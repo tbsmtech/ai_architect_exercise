@@ -12,14 +12,16 @@ def get_grade(mark):
     else:
         return "E"
 
-
 st.title("Student grade")
+
 if "students" not in st.session_state:
     st.session_state.students = []
+
 with st.form("add_student_form"):
     name = st.text_input("Student name")
     mark = st.number_input("Mark (0-100)", min_value=0, max_value=100, step=1)
     submitted = st.form_submit_button("Add student")
+
 if submitted:
     if not name.strip():
         st.error("Student name cannot be empty.")
