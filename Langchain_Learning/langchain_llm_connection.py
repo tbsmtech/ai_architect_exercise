@@ -3,7 +3,6 @@ warnings.filterwarnings("ignore")
 
 import langchain
 from langchain_core.prompts import ChatPromptTemplate
-#from langchain_openai import ChatOpenAI #OpenAI
 from langchain_google_genai import ChatGoogleGenerativeAI
 print("Langchain Version ",langchain.__version__)
 
