@@ -17,17 +17,19 @@ for doc in documents:
     print("\n--- Metadata ---")
     print(doc.metadata)
 
-# 1. Initialize the loader with your PDF file path
-loader = PyPDFLoader("BalasubramanianIyer_Resume_20261210_PM.pdf")
+# # 1. Initialize the loader with your PDF file path
+# loader = PyPDFLoader("BalasubramanianIyer_Resume_20261210_PM.pdf")
 
-# 2. Load the PDF pages into a list of Document objects
-pages = loader.load()
+# # 2. Load the PDF pages into a list of Document objects
+# pages = loader.load()
 
-# 3. Print total page count, content, and metadata
-print(f"Total pages loaded: {len(pages)}\n")
+# # 3. Print total page count, content, and metadata
+# print(f"Total pages loaded: {len(pages)}\n")
 
-for page in pages:
-    print(f"--- Page {page.metadata.get('page', 0) + 1} ---")
-    print(page.page_content)
-    print("Metadata:", page.metadata)
-    print()
+# for page in pages:
+#     print(f"--- Page {page.metadata.get('page', 0) + 1} ---")
+#     print(page.page_content)
+#     print("Metadata:", page.metadata)
+#     print()
+
+
