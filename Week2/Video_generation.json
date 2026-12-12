@@ -1,0 +1,149 @@
+{
+  "Subject": {
+    "primary": "Veerappa Swami, faithfully recreated from the attached original temple idol photograph.",
+    "appearance": "Preserve the original facial identity, thick black moustache, expressive eyes, large red traditional turban, white dhoti, colourful silk borders and traditional jewellery.",
+    "body_structure": "Exactly two arms and two hands with anatomically correct proportions.",
+    "garlands": "Remove all flower garlands completely.",
+    "weapon": "One long traditional South Indian Aruval (curved ceremonial sickle) held in the right hand.",
+    "horse": "A majestic, muscular, pure white horse with flowing white mane and tail, traditional golden bridle, rope reins and beautifully decorated saddle.",
+    "riding_position": "Veerappa Swami sits upright and majestically on the white horse."
+  },
+
+  "Composition": {
+    "reference": "Use the attached temple photograph as the primary reference for Veerappa Swami's face, costume and identity.",
+    "framing": "Cinematic combination of frontal shots, wide village views, side-tracking shots and close-up devotional moments.",
+    "hand_positions": {
+      "right_hand": "Holds exactly one long traditional curved Aruval, prominently visible.",
+      "left_hand": "Holds the rope reins connected to the white horse's bridle."
+    },
+    "continuity": "Maintain the same facial identity, clothing, turban, weapon, horse and hand positions throughout the entire video.",
+    "villagers": "Show villagers of different ages, including elderly people, women and children, dressed in traditional South Indian village clothing."
+  },
+
+  "Action": {
+    "sequence": [
+      {
+        "time": "0-6 seconds",
+        "scene": "Divine Awakening",
+        "action": "Inside the temple sanctum, Veerappa Swami gradually comes alive. A golden divine aura surrounds him. He majestically rises from his seated position. His original appearance is preserved."
+      },
+      {
+        "time": "6-11 seconds",
+        "scene": "Mounting the White Horse",
+        "action": "A magnificent white horse approaches. Veerappa Swami gracefully mounts the horse. He holds one long Aruval in his right hand and the horse's rope reins in his left hand."
+      },
+      {
+        "time": "11-18 seconds",
+        "scene": "Entering the Village",
+        "action": "Veerappa Swami rides the white horse slowly through the main street of a traditional South Indian village. The camera captures the horse and rider from the front and side. Villagers notice his arrival and gather respectfully along both sides of the street."
+      },
+      {
+        "time": "18-26 seconds",
+        "scene": "Villagers Offer Prayers",
+        "action": "As Veerappa Swami passes, villagers fold their hands in prayer (Namaskaram), bow their heads and respectfully kneel. Elderly villagers bow down in devotion. Women offer prayers with traditional lamps and children stand with folded hands. Everyone expresses reverence and devotion towards Swami."
+      },
+      {
+        "time": "26-34 seconds",
+        "scene": "Divine Village Procession",
+        "action": "The white horse continues majestically through the village streets. Villagers on both sides bow down, pray and seek Swami's blessings. Traditional houses, temple decorations and festive devotional surroundings create a sacred village atmosphere."
+      },
+      {
+        "time": "34-40 seconds",
+        "scene": "Majestic Divine Finale",
+        "action": "The horse moves into an open village square. Veerappa Swami sits upright holding the long Aruval in his right hand and the horse reins in his left hand. Villagers bow down together in devotion. The camera slowly pulls back to reveal the entire village paying homage to Veerappa Swami, surrounded by a radiant golden aura."
+      }
+    ]
+  },
+
+  "Location": {
+    "primary": "A traditional rural South Indian village in Tamil Nadu.",
+    "streets": "Narrow village streets with traditional tiled-roof houses, stone pathways, village temples and decorated entrances.",
+    "environment": "Traditional kolam designs outside houses, brass oil lamps, banana tree decorations and festive temple surroundings.",
+    "villagers": "Authentic South Indian village people wearing traditional veshti, sarees and simple traditional clothing.",
+    "atmosphere": "A sacred village celebration welcoming Veerappa Swami."
+  },
+
+  "Aesthetics": {
+    "visual_style": "Photorealistic cinematic devotional fantasy with realistic human and horse movements.",
+    "lighting": "Warm golden sunlight combined with a subtle divine golden aura around Veerappa Swami.",
+    "colours": "Rich traditional red, gold, white, green and saffron.",
+    "effects": "Subtle divine light rays, floating atmospheric particles and occasional flower petals in the village surroundings. No flower garlands on the deity.",
+    "horse": "Pure white throughout the video, with realistic muscular movement and flowing mane.",
+    "mood": "Divine, majestic, powerful, devotional and emotionally uplifting.",
+    "quality": "4K cinematic realism, detailed textures, realistic expressions and smooth animation."
+  },
+
+  "Technical": {
+    "minimum_duration": "30 seconds",
+    "preferred_duration": "40 seconds",
+    "aspect_ratio": "16:9",
+    "frame_rate": "24 fps",
+    "camera": "Cinematic tracking, wide-angle village shots, frontal horse-riding shots and close-ups of villagers praying.",
+    "transitions": "Smooth transitions between temple awakening, horse mounting, village procession and final devotional scene.",
+    "motion": "Natural human movements, realistic horse galloping and walking, authentic village crowd behaviour."
+  },
+
+  "Negative_Prompt": [
+    "No additional arms, hands, fingers or limbs.",
+    "Exactly two arms and two hands.",
+    "Only one long Aruval in the right hand.",
+    "Only horse rope reins in the left hand.",
+    "Never change or switch hand positions.",
+    "No duplicated weapons.",
+    "No flower garlands on Veerappa Swami.",
+    "No changes to original face, moustache, red turban or costume.",
+    "Pure white horse only. No black, brown or grey horse.",
+    "No distorted horse anatomy.",
+    "No unnatural riding posture.",
+    "No floating or sliding villagers.",
+    "No identical duplicated villagers or distorted faces.",
+    "Villagers must bow naturally with folded hands and respectful devotional gestures.",
+    "No modern city buildings, vehicles or urban streets.",
+    "No cartoon effects or artificial-looking characters.",
+    "No text, subtitles, logos or watermarks."
+  ]
+}
+{
+  "visual_reference": {
+    "starting_reference": "Use the second picture as the primary visual reference. Veerappa Swami must be riding a majestic pure white horse.",
+    "ending_reference": "Use the fourth picture as the exact visual inspiration for the final scene. End with Veerappa Swami riding the white horse, surrounded by villagers paying homage.",
+    "identity_consistency": "Preserve Veerappa Swami's original face, red turban, moustache, white dhoti and traditional appearance from the uploaded photograph."
+  },
+  "video_sequence": {
+    "duration": "40 seconds",
+    "scenes": [
+      {
+        "time": "0-10 seconds",
+        "action": "Veerappa Swami rides the majestic white horse through a traditional Tamil Nadu village street. He holds one long Aruval in his right hand and the horse's rope reins in his left hand."
+      },
+      {
+        "time": "10-20 seconds",
+        "action": "The horse walks majestically through the village. Villagers notice Swami's arrival and gather along both sides of the street."
+      },
+      {
+        "time": "20-30 seconds",
+        "action": "Villagers fold their hands, bow down, kneel and pray as Veerappa Swami passes. Elderly people, women and children respectfully seek his blessings."
+      },
+      {
+        "time": "30-40 seconds",
+        "action": "Recreate the composition and atmosphere of the fourth reference picture. Show a wide cinematic view of Veerappa Swami riding the white horse with villagers bowing and praying on both sides. The horse moves slowly forward as a golden divine aura surrounds Swami. Gradually pull the camera back and finish on this majestic devotional tableau."
+      }
+    ]
+  },
+  "continuity_rules": {
+    "right_hand": "One long traditional Aruval throughout.",
+    "left_hand": "Horse rope reins throughout.",
+    "horse": "Pure white throughout.",
+    "anatomy": "Exactly two arms and two hands.",
+    "garlands": "No flower garlands on Veerappa Swami.",
+    "appearance": "No facial, costume or identity changes."
+  },
+  "final_shot": {
+    "reference": "Fourth picture",
+    "composition": "Wide cinematic village procession with Veerappa Swami on the white horse as the central subject.",
+    "villagers": "All villagers respectfully bowing down with folded hands in prayer.",
+    "lighting": "Warm golden divine illumination.",
+    "camera": "Slow cinematic pullback.",
+    "ending": "Hold the final majestic devotional composition for 3 seconds."
+  }
+}
