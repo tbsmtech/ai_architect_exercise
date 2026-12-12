@@ -15,8 +15,8 @@ if os.getenv("GOOGLE_API_KEY"):
     #model=ChatOpenAI(model="gpt-5-mini")
     model = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
     prompt = ChatPromptTemplate.from_template(
-        "Reply in exactly 5 words: Langchain makes development"
-    )
+        "Reply in exactly 20 words or lesser: Why Basel end game is required"
+     )
     messages=prompt.format_messages()
     response=model.invoke(messages)    
     print(response.text)

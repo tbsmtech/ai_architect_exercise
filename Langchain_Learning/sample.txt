@@ -1,0 +1,13 @@
+Nexus Cloud Platform: Employee Onboarding & Engineering Handbook
+
+Section 1: Remote Work and Office Hours
+Employees on the engineering team follow a hybrid schedule. Core collaboration hours are 10:00 AM to 4:00 PM IST from Monday through Friday. Team members may work remotely on Wednesdays and Fridays without prior manager approval. If an employee needs to work fully remote for more than two consecutive weeks, they must submit a temporary remote request through the HR portal at least five business days in advance.
+
+Section 2: Expense Reimbursement Policy
+The company provides a monthly internet allowance of 1,500 INR and a one-time home office setup stipend of 25,000 INR for ergonomic chairs, monitors, or desks. All expense receipts must be uploaded to the FinTrack portal within 30 days of purchase. Reimbursements are processed during the final payroll cycle of each month. Meals and personal travel are not eligible unless tied to an approved client visit.
+
+Section 3: Production Deployment and Incident Response
+Code changes merged into the main branch automatically trigger staging tests. Production deployments require approval from at least two senior engineers and are restricted on Fridays after 2:00 PM to prevent weekend outages. If a Severity-1 production outage occurs, the on-call engineer must acknowledge the PagerDuty alert within 15 minutes and open a dedicated incident bridge channel in Slack.
+
+Section 4: API Security and Credential Management
+All internal microservices communicate using mutual TLS and short-lived OAuth2 tokens. Developers must never hardcode database passwords, cloud access keys, or LLM API tokens inside source repositories. Secrets must be stored in HashiCorp Vault for production workloads and in local .env files excluded via .gitignore during development. API keys rotate automatically every 90 days.
