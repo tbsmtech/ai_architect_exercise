@@ -17,7 +17,6 @@ text_splitter = RecursiveCharacterTextSplitter(
 chunks = text_splitter.split_documents(documents)
 
 print(f"Total chunks created: {len(chunks)}\n")
-
 # 4. Print each chunk and highlight the exact overlap with the previous chunk
 for i, chunk in enumerate(chunks):
     print(f"=== Chunk {i + 1} (Length: {len(chunk.page_content)} chars) ===")
