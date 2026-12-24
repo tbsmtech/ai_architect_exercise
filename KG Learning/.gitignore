@@ -1,0 +1,7 @@
+# Environment files
+.env
+neo4j.env
+.env.*
+!.env.example
+!.env.*.example
+Neo4j-066f7f6e-Created-2026-12-21.txt
