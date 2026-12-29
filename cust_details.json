@@ -1,7 +1,0 @@
-{
-  "custname": "alex_dev",
-  "active": true,
-  "roles": ["admin", "editor"],
-  "login_count": 42,
-  "manager": "Emilia"
-}
